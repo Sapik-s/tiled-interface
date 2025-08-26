@@ -72,7 +72,7 @@ function isCardActive(cardId: string): boolean {
         >
         <span
           v-for="item in elements"
-          @click="cardStore.addElementToCard(card.id, item); toggleScrollbar(null)"
+          @click="cardStore.addElementToCard(card.id, item); toggleScrollbar('')"
         >
           {{ item.label }}
         </span>
